@@ -1,16 +1,16 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-
+ 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const port = Number(process.env.PORT) || 3000;
-
+const port = 3003;
+ 
 const config = {
   apps: [
     {
       name: "aus.zonvoir.com",
       cwd: __dirname,
-      script: "node_modules/next/dist/bin/next",
-      args: `start -p ${port}`,
+      script: "npm",
+      args: `start -- --port ${port}`,
       instances: 1,
       exec_mode: "fork",
       autorestart: true,
@@ -31,5 +31,5 @@ const config = {
     },
   ],
 };
-
+ 
 export default config;
