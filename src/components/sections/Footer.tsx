@@ -12,7 +12,7 @@ export function Footer({ anchorPrefix = "" }: { anchorPrefix?: string }) {
     <footer className="zv-footer relative isolate overflow-hidden border-t border-(--rule) px-(--gutter)">
       <div className="grid grid-cols-[1.4fr_0.95fr_1.3fr] gap-x-[48px] gap-y-[40px] pb-[92px] pt-[58px] max-[1060px]:grid-cols-[1fr_1.2fr] max-[1060px]:gap-[40px] max-[620px]:grid-cols-1 max-[620px]:gap-[34px] max-[620px]:pb-[128px] max-[620px]:pt-[46px]">
         <div className="max-[1060px]:col-span-full">
-          <CommonLink href={SITE_URLS.home} className="mb-[22px] inline-block">
+          <div className="mb-[22px] inline-block">
             <CommonImage
               src="/images/zonvoir-logo.png"
               alt="Zonvoir - We Turn Vision Into Live"
@@ -20,7 +20,7 @@ export function Footer({ anchorPrefix = "" }: { anchorPrefix?: string }) {
               height={521}
               className="block h-auto w-[190px]"
             />
-          </CommonLink>
+          </div>
           <p className="mb-[8px] max-w-none text-[16px] font-semibold text-(--text)">
             Serving Australian businesses from India.
           </p>

@@ -104,7 +104,7 @@ export function Header({ anchorPrefix = "" }: { anchorPrefix?: string }) {
 
       <header className="zv-header sticky top-[12px] z-20 mx-auto mt-[12px] mb-[-74px] w-[min(1260px,calc(100%-40px))] rounded-full border border-transparent max-[1060px]:w-[calc(100%-28px)] max-[620px]:top-[8px] max-[620px]:mt-[8px] max-[620px]:mb-[-62px] max-[620px]:w-[calc(100%-20px)] max-[340px]:w-[calc(100%-12px)]">
         <div className="flex h-[60px] items-center justify-between gap-[24px] py-0 pl-[24px] pr-[8px] min-[1200px]:grid min-[1200px]:grid-cols-[1fr_auto_1fr] max-[1199px]:min-[1061px]:gap-[12px] max-[1199px]:min-[1061px]:pl-[22px] max-[1060px]:h-[58px] max-[1060px]:gap-[12px] max-[1060px]:pl-[20px] max-[1060px]:pr-[7px] max-[620px]:h-[52px] max-[620px]:gap-[8px] max-[620px]:pl-[14px] max-[620px]:pr-[6px] max-[380px]:gap-[6px] max-[380px]:pl-[12px] max-[380px]:pr-[6px]">
-          <CommonLink href={SITE_URLS.home} className="w-fit shrink-0">
+          <div className="w-fit shrink-0">
             <CommonImage
               src="/images/zonvoir-logo.png"
               alt="Zonvoir - We Turn Vision Into Live"
@@ -113,7 +113,7 @@ export function Header({ anchorPrefix = "" }: { anchorPrefix?: string }) {
               priority
               className="block h-auto w-[138px] max-[1199px]:min-[1061px]:w-[128px] max-[620px]:w-[86px] max-[420px]:w-[74px] max-[340px]:w-[64px]"
             />
-          </CommonLink>
+          </div>
 
           {/* Desktop navigation */}
           <nav
