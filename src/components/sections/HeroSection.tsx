@@ -19,7 +19,12 @@ import {
   CommonSelect,
   CommonTextarea,
 } from "@/components/ui";
-import { HERO_FEATURES, SERVICE_OPTIONS, SITE_URLS } from "@/data/site-data";
+import {
+  BUDGET_OPTIONS,
+  HERO_FEATURES,
+  SERVICE_OPTIONS,
+  SITE_URLS,
+} from "@/data/site-data";
 
 interface HeroSectionProps {
   selectedService: string;
@@ -54,6 +59,7 @@ export function HeroSection({
     const interestedField = String(
       formData.get("service") ?? selectedService
     ).trim();
+    const budget = String(formData.get("budget") ?? "").trim();
     const message = String(formData.get("details") ?? "").trim();
 
     setErrorMessage(null);
@@ -71,6 +77,7 @@ export function HeroSection({
           phone,
           companyName,
           interestedField,
+          budget,
           message,
         }),
       });
@@ -103,7 +110,7 @@ export function HeroSection({
 
   return (
     <div className="zv-hero relative isolate overflow-hidden border-b border-(--rule) pb-[68px] max-[1060px]:pb-[116px] max-[620px]:pb-[178px]">
-      <div className="grid grid-cols-[minmax(0,1fr)_490px] items-center gap-[64px] px-(--gutter) pb-[44px] pt-[calc(82px+clamp(30px,3.2vw,48px))] max-[1060px]:grid-cols-[minmax(0,1fr)] max-[1060px]:justify-items-center max-[1060px]:gap-[36px] max-[620px]:justify-items-stretch max-[620px]:gap-[28px]">
+      <div className="grid grid-cols-[minmax(0,1fr)_560px] items-center gap-[48px] px-(--gutter) pb-[44px] pt-[calc(82px+clamp(30px,3.2vw,48px))] max-[1199px]:min-[1061px]:grid-cols-[minmax(0,1fr)_520px] max-[1199px]:min-[1061px]:gap-[32px] max-[1060px]:grid-cols-[minmax(0,1fr)] max-[1060px]:justify-items-center max-[1060px]:gap-[36px] max-[620px]:justify-items-stretch max-[620px]:gap-[28px]">
         <div className="pitch max-[1060px]:min-[700px]:max-w-[600px] max-[1060px]:min-[700px]:text-center max-[620px]:contents">
           <div className="max-[620px]:order-1">
             <CommonBadge className="max-[1060px]:min-[700px]:mb-[16px]">
@@ -161,7 +168,7 @@ export function HeroSection({
             id="consult"
             role="status"
             aria-live="polite"
-            className="flex min-h-[540px] flex-col rounded-[22px] border border-(--edge) bg-[#1c1f2cf7] p-[30px] shadow-[0_30px_80px_#000a] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:min-h-[420px] max-[1060px]:min-[700px]:w-full max-[1060px]:min-[700px]:max-w-[500px] max-[1060px]:min-[700px]:p-[24px] max-[620px]:order-2 max-[620px]:min-h-[460px] max-[620px]:px-[20px] max-[620px]:py-[26px]"
+            className="flex min-h-[540px] flex-col rounded-[22px] border border-(--edge) bg-[#1c1f2cf7] p-[30px] shadow-[0_30px_80px_#000a] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:min-h-[420px] max-[1060px]:min-[700px]:w-full max-[1060px]:min-[700px]:max-w-[560px] max-[1060px]:min-[700px]:p-[24px] max-[620px]:order-2 max-[620px]:min-h-[460px] max-[620px]:px-[20px] max-[620px]:py-[26px]"
           >
             <button
               type="button"
@@ -246,7 +253,7 @@ export function HeroSection({
               onResetNotice();
             }}
             onSubmit={handleSubmit}
-            className="rounded-[22px] border border-(--edge) bg-[#1c1f2cf7] p-[30px] shadow-[0_30px_80px_#000a] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:w-full max-[1060px]:min-[700px]:max-w-[500px] max-[1060px]:min-[700px]:p-[24px] max-[620px]:order-2 max-[620px]:px-[20px] max-[620px]:py-[26px]"
+            className="rounded-[22px] border border-(--edge) bg-[#1c1f2cf7] p-[30px] shadow-[0_30px_80px_#000a] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:w-full max-[1060px]:min-[700px]:max-w-[560px] max-[1060px]:min-[700px]:p-[24px] max-[620px]:order-2 max-[620px]:px-[20px] max-[620px]:py-[26px]"
           >
             <h2 className="mb-[6px] text-[26px] tracking-[-0.025em] max-[1060px]:min-[700px]:text-center max-[1060px]:min-[700px]:text-[22px]">
               Book a free consultation
@@ -255,7 +262,7 @@ export function HeroSection({
               Tell us what you need. We’ll reply within one business day.
             </p>
 
-            <div className="my-[20px] grid grid-cols-[1fr_1.14fr] gap-[15px] max-[1060px]:min-[700px]:my-[16px] max-[1060px]:min-[700px]:gap-[12px] max-[620px]:grid-cols-1">
+            <div className="my-[20px] grid grid-cols-[1fr_1.22fr] items-end gap-[15px] max-[1060px]:min-[700px]:my-[16px] max-[1060px]:min-[700px]:gap-[12px] max-[620px]:grid-cols-1 max-[620px]:items-stretch">
               <CommonInput
                 label="Full name"
                 name="fullName"
@@ -300,7 +307,19 @@ export function HeroSection({
                   if (errorMessage) setErrorMessage(null);
                   onResetNotice();
                 }}
-                wrapperClassName="col-span-full"
+              />
+              <CommonSelect
+                label="Estimated Project Budget"
+                id="budget"
+                name="budget"
+                optional
+                placeholder="Select budget"
+                options={BUDGET_OPTIONS}
+                defaultValue=""
+                onChange={() => {
+                  if (errorMessage) setErrorMessage(null);
+                  onResetNotice();
+                }}
               />
               <CommonTextarea
                 label="Project details"

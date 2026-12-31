@@ -64,6 +64,17 @@ export const SERVICE_OPTIONS = [
   "Help deciding",
 ] as const;
 
+export const BUDGET_OPTIONS = [
+  "Not Decided",
+  "below $1,000",
+  "$2,000 - $5,000",
+  "$5,000 - $10,000",
+  "$10,000 - $15,000",
+  "$15,000 - $30,000",
+  "$30,000 - $50,000",
+  "$50,000 - $100,000",
+] as const;
+
 export const STATS: Array<{
   icon: IconType;
   value: string;

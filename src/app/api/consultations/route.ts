@@ -6,6 +6,7 @@ interface ConsultationPayload {
   phone?: unknown;
   companyName?: unknown;
   interestedField?: unknown;
+  budget?: unknown;
   message?: unknown;
 }
 
@@ -31,7 +32,13 @@ export async function POST(request: Request) {
   const phone = cleanString(body.phone);
   const companyName = cleanString(body.companyName);
   const interestedField = cleanString(body.interestedField);
-  const message = cleanString(body.message);
+  const budget = cleanString(body.budget);
+  const rawMessage = cleanString(body.message);
+  const message = budget
+    ? rawMessage
+      ? `${rawMessage}\n\nEstimated Project Budget: ${budget}`
+      : `Estimated Project Budget: ${budget}`
+    : rawMessage;
 
   if (!fullName || !email || !phone) {
     return NextResponse.json(
