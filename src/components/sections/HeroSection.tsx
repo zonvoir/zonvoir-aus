@@ -112,8 +112,8 @@ export function HeroSection({
   };
 
   return (
-    <div className="zv-hero relative isolate overflow-hidden border-b border-(--rule) pb-[68px] max-[1060px]:pb-[116px] max-[620px]:pb-[178px]">
-      <div className="grid grid-cols-[minmax(0,1fr)_560px] items-center gap-[48px] px-(--gutter) pb-[44px] pt-[calc(82px+clamp(30px,3.2vw,48px))] max-[1199px]:min-[1061px]:grid-cols-[minmax(0,1fr)_520px] max-[1199px]:min-[1061px]:gap-[32px] max-[1060px]:grid-cols-[minmax(0,1fr)] max-[1060px]:justify-items-center max-[1060px]:gap-[36px] max-[620px]:justify-items-stretch max-[620px]:gap-[28px]">
+    <div className="zv-hero relative isolate overflow-hidden border-b border-(--rule) pb-[68px] min-[1061px]:flex min-[1061px]:min-h-screen min-[1061px]:items-center max-[1060px]:pb-[116px] max-[620px]:pb-[178px]">
+      <div className="grid w-full grid-cols-[minmax(0,1fr)_560px] items-center gap-[48px] px-(--gutter) pb-[44px] pt-[calc(82px+clamp(30px,3.2vw,48px))] min-[1061px]:pb-[48px] min-[1061px]:pt-[92px] max-[1199px]:min-[1061px]:grid-cols-[minmax(0,1fr)_520px] max-[1199px]:min-[1061px]:gap-[32px] max-[1060px]:grid-cols-[minmax(0,1fr)] max-[1060px]:justify-items-center max-[1060px]:gap-[36px] max-[620px]:justify-items-stretch max-[620px]:gap-[28px]">
         <div className="pitch max-[1060px]:min-[621px]:max-w-[620px] max-[1060px]:min-[621px]:text-center max-[620px]:contents">
           <div className="max-[620px]:order-1">
             <CommonBadge className="max-[1060px]:min-[621px]:mb-[16px]">
