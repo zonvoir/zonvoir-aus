@@ -1,6 +1,7 @@
 "use client";
 
 import { type FormEvent, useState } from "react";
+import { FaStar } from "react-icons/fa6";
 import {
   LuArrowLeft,
   LuArrowRight,
@@ -111,12 +112,12 @@ export function HeroSection({
   return (
     <div className="zv-hero relative isolate overflow-hidden border-b border-(--rule) pb-[68px] max-[1060px]:pb-[116px] max-[620px]:pb-[178px]">
       <div className="grid grid-cols-[minmax(0,1fr)_560px] items-center gap-[48px] px-(--gutter) pb-[44px] pt-[calc(82px+clamp(30px,3.2vw,48px))] max-[1199px]:min-[1061px]:grid-cols-[minmax(0,1fr)_520px] max-[1199px]:min-[1061px]:gap-[32px] max-[1060px]:grid-cols-[minmax(0,1fr)] max-[1060px]:justify-items-center max-[1060px]:gap-[36px] max-[620px]:justify-items-stretch max-[620px]:gap-[28px]">
-        <div className="pitch max-[1060px]:min-[700px]:max-w-[600px] max-[1060px]:min-[700px]:text-center max-[620px]:contents">
+        <div className="pitch max-[1060px]:min-[621px]:max-w-[620px] max-[1060px]:min-[621px]:text-center max-[620px]:contents">
           <div className="max-[620px]:order-1">
-            <CommonBadge className="max-[1060px]:min-[700px]:mb-[16px]">
+            <CommonBadge className="max-[1060px]:min-[621px]:mb-[16px]">
               Web Development Australia
             </CommonBadge>
-            <h1 className="max-[1060px]:min-[700px]:mb-[14px] max-[1060px]:min-[700px]:text-[clamp(34px,4.8vw,44px)] max-[1060px]:min-[700px]:leading-[1.12] max-[620px]:mb-0">
+            <h1 className="max-[1060px]:min-[621px]:mb-[14px] max-[1060px]:min-[621px]:text-[clamp(32px,4.8vw,44px)] max-[1060px]:min-[621px]:leading-[1.12] max-[620px]:mb-0">
               Custom web
               <br />
               development for
@@ -125,41 +126,90 @@ export function HeroSection({
             </h1>
           </div>
           <div className="max-[620px]:order-3">
-            <p className="max-w-[31em] text-[18px] text-[#dde0ea] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:text-[16px] max-[620px]:text-[17px]">
-              Build a website that brings in enquiries, a portal that keeps
-              customers informed or a mobile app your field team can use on the
-              job.
+            <p className="max-w-[31em] text-[18px] text-[#dde0ea] max-[1199px]:min-[1061px]:text-[16.5px] max-[1060px]:min-[621px]:mx-auto max-[1060px]:min-[621px]:text-[16px] max-[620px]:text-[16.5px]">
+              From high-performing business websites to custom web applications
+              and mobile apps, we help Australian businesses attract customers,
+              simplify operations and reduce manual work.
             </p>
 
-            <ul className="my-[28px] mb-[34px] grid list-none grid-cols-[repeat(2,max-content)] gap-x-[32px] gap-y-[14px] p-0 text-[15px] font-semibold max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:my-[22px] max-[1060px]:min-[700px]:mb-[28px] max-[1060px]:min-[700px]:w-fit max-[1060px]:min-[700px]:gap-x-[28px] max-[1060px]:min-[700px]:gap-y-[10px] max-[1060px]:min-[700px]:text-[14.5px] max-[620px]:grid-cols-1">
+            <ul className="my-[28px] mb-[34px] grid max-w-[38em] list-none grid-cols-2 gap-x-[24px] gap-y-[14px] p-0 text-[14.5px] font-semibold leading-[1.35] max-[1199px]:min-[1061px]:gap-x-[16px] max-[1199px]:min-[1061px]:text-[13.5px] max-[1060px]:min-[621px]:mx-auto max-[1060px]:min-[621px]:my-[22px] max-[1060px]:min-[621px]:mb-[28px] max-[1060px]:min-[621px]:max-w-[580px] max-[1060px]:min-[621px]:gap-x-[24px] max-[1060px]:min-[621px]:gap-y-[12px] max-[1060px]:min-[621px]:text-left max-[620px]:my-[22px] max-[620px]:mb-[26px] max-[620px]:grid-cols-1 max-[620px]:gap-y-[12px]">
               {HERO_FEATURES.map((feature) => (
-                <li key={feature} className="flex items-center gap-[11px]">
+                <li key={feature} className="flex items-start gap-[10px]">
                   <CommonIcon
                     icon={LuCheck}
                     variant="check"
+                    className="mt-[1px]"
                     iconClassName="size-[13px]"
                     strokeWidth={2.8}
                   />
-                  {feature}
+                  <span>{feature}</span>
                 </li>
               ))}
             </ul>
 
-            <CommonLink
-              href="#consult"
-              variant="btn"
-              className="mr-[12px] hidden align-top max-[1060px]:inline-flex max-[620px]:mb-[12px] max-[620px]:mr-0 max-[620px]:flex max-[620px]:justify-center"
-            >
-              Book a free consultation
-            </CommonLink>
-            <CommonLink
-              href="#work"
-              variant="worklink"
-              className="max-[620px]:mb-[12px] max-[620px]:mr-0 max-[620px]:flex max-[620px]:justify-center"
-            >
-              <CommonIcon icon={LuLayoutGrid} iconClassName="size-[20px]" strokeWidth={1.7} />
-              See our Australian projects
-            </CommonLink>
+            <div className="flex flex-wrap items-center gap-[12px] max-[1060px]:min-[621px]:justify-center max-[620px]:flex-col max-[620px]:items-stretch">
+              <CommonLink
+                href="#consult"
+                variant="btn"
+                className="hidden max-[1060px]:inline-flex max-[620px]:w-full max-[620px]:justify-center"
+              >
+                Book a free consultation
+              </CommonLink>
+              <CommonLink
+                href="#work"
+                variant="worklink"
+                className="max-[620px]:w-full max-[620px]:justify-center"
+              >
+                <CommonIcon icon={LuLayoutGrid} iconClassName="size-[20px]" strokeWidth={1.7} />
+                See our Australian projects
+              </CommonLink>
+            </div>
+
+            <div className="mt-[22px] flex flex-wrap items-center gap-x-[16px] gap-y-[10px] max-[1060px]:min-[621px]:justify-center max-[620px]:mt-[18px] max-[620px]:justify-center max-[480px]:gap-x-[12px]">
+              <CommonLink
+                href={SITE_URLS.trustpilot}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex shrink-0 items-center gap-[7px] whitespace-nowrap transition-opacity duration-150 hover:opacity-85"
+              >
+                <span className="inline-flex items-center gap-[5px] text-[17.5px] font-bold leading-none tracking-[-0.02em] text-white max-[620px]:text-[15.5px]">
+                  <CommonIcon
+                    icon={FaStar}
+                    iconClassName="size-[20px] shrink-0 text-[#00b67a] max-[620px]:size-[17px]"
+                  />
+                  Trustpilot
+                </span>
+                <span className="text-[14px] font-semibold text-[#e2e5ee] max-[620px]:text-[13px]">
+                  4.6 <span className="font-normal text-(--muted)">(23 Reviews)</span>
+                </span>
+              </CommonLink>
+
+              <span
+                aria-hidden="true"
+                className="h-[18px] w-px bg-white/25 max-[480px]:hidden"
+              />
+
+              <CommonLink
+                href={SITE_URLS.clutch}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex shrink-0 items-center gap-[7px] whitespace-nowrap transition-opacity duration-150 hover:opacity-85"
+              >
+                <span className="inline-flex items-center text-[19px] font-bold leading-none tracking-[-0.03em] text-white max-[620px]:text-[16.5px]">
+                  <span className="relative inline-block">
+                    C
+                    <span
+                      aria-hidden="true"
+                      className="absolute left-[54%] top-[53%] size-[4.5px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-(--coral) max-[620px]:size-[4px]"
+                    />
+                  </span>
+                  lutch
+                </span>
+                <span className="text-[14px] font-semibold text-[#e2e5ee] max-[620px]:text-[13px]">
+                  5.0 <span className="font-normal text-(--muted)">(14 Reviews)</span>
+                </span>
+              </CommonLink>
+            </div>
           </div>
         </div>
 
@@ -168,7 +218,7 @@ export function HeroSection({
             id="consult"
             role="status"
             aria-live="polite"
-            className="flex min-h-[540px] flex-col rounded-[22px] border border-(--edge) bg-[#1c1f2cf7] p-[30px] shadow-[0_30px_80px_#000a] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:min-h-[420px] max-[1060px]:min-[700px]:w-full max-[1060px]:min-[700px]:max-w-[560px] max-[1060px]:min-[700px]:p-[24px] max-[620px]:order-2 max-[620px]:min-h-[460px] max-[620px]:px-[20px] max-[620px]:py-[26px]"
+            className="flex min-h-[540px] flex-col rounded-[22px] border border-(--edge) bg-[#1c1f2cf7] p-[30px] shadow-[0_30px_80px_#000a] max-[1199px]:min-[1061px]:p-[24px] max-[1060px]:min-[621px]:mx-auto max-[1060px]:min-[621px]:min-h-[420px] max-[1060px]:min-[621px]:w-full max-[1060px]:min-[621px]:max-w-[560px] max-[1060px]:min-[621px]:p-[24px] max-[620px]:order-2 max-[620px]:min-h-[460px] max-[620px]:px-[20px] max-[620px]:py-[24px]"
           >
             <button
               type="button"
@@ -253,16 +303,16 @@ export function HeroSection({
               onResetNotice();
             }}
             onSubmit={handleSubmit}
-            className="rounded-[22px] border border-(--edge) bg-[#1c1f2cf7] p-[30px] shadow-[0_30px_80px_#000a] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:w-full max-[1060px]:min-[700px]:max-w-[560px] max-[1060px]:min-[700px]:p-[24px] max-[620px]:order-2 max-[620px]:px-[20px] max-[620px]:py-[26px]"
+            className="rounded-[22px] border border-(--edge) bg-[#1c1f2cf7] p-[30px] shadow-[0_30px_80px_#000a] max-[1199px]:min-[1061px]:p-[24px] max-[1060px]:min-[621px]:mx-auto max-[1060px]:min-[621px]:w-full max-[1060px]:min-[621px]:max-w-[560px] max-[1060px]:min-[621px]:p-[24px] max-[620px]:order-2 max-[620px]:px-[20px] max-[620px]:py-[24px]"
           >
-            <h2 className="mb-[6px] text-[26px] tracking-[-0.025em] max-[1060px]:min-[700px]:text-center max-[1060px]:min-[700px]:text-[22px]">
+            <h2 className="mb-[6px] text-[26px] tracking-[-0.025em] max-[1060px]:min-[621px]:text-center max-[1060px]:min-[621px]:text-[22px] max-[620px]:text-[22px]">
               Book a free consultation
             </h2>
-            <p className="max-[1060px]:min-[700px]:text-center max-[1060px]:min-[700px]:text-[14px]">
+            <p className="max-[1060px]:min-[621px]:text-center max-[1060px]:min-[621px]:text-[14px] max-[620px]:text-[14.5px]">
               Tell us what you need. We’ll reply within one business day.
             </p>
 
-            <div className="my-[20px] grid grid-cols-[1fr_1.22fr] items-end gap-[15px] max-[1060px]:min-[700px]:my-[16px] max-[1060px]:min-[700px]:gap-[12px] max-[620px]:grid-cols-1 max-[620px]:items-stretch">
+            <div className="my-[20px] grid grid-cols-[1fr_1.22fr] items-end gap-[15px] max-[1199px]:min-[1061px]:grid-cols-[1fr_1.28fr] max-[1199px]:min-[1061px]:gap-[12px] max-[1060px]:min-[621px]:my-[16px] max-[1060px]:min-[621px]:gap-[12px] max-[620px]:my-[16px] max-[620px]:grid-cols-1 max-[620px]:items-stretch max-[620px]:gap-[12px]">
               <CommonInput
                 label="Full name"
                 name="fullName"

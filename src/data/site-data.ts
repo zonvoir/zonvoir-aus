@@ -44,10 +44,10 @@ export const NAV_ITEMS = [
 ] as const;
 
 export const HERO_FEATURES = [
-  "Custom websites & apps",
-  "Dedicated developers",
-  "Australian time zone support",
-  "Ongoing maintenance",
+  "Custom Websites & Business Applications",
+  "Dedicated Development Team",
+  "Australian Business Hours Support",
+  "3–6 Months of Agreed Bug-Fixing Support*",
 ] as const;
 
 export const SERVICE_OPTIONS = [
