@@ -53,7 +53,7 @@ export function LegalPageLayout({
               <h1 className="mb-[16px] text-[clamp(34px,3.8vw,50px)]">
                 {title} <em>{highlight}</em>
               </h1>
-              <p className="max-w-[44em] text-[16.5px] leading-[1.6] text-[#c2c5d0]">
+              <p className="max-w-[44em] text-[16.5px] leading-[1.6] text-[#dde0ea]">
                 {intro}
               </p>
               <p className="mt-[14px] text-[13.5px] font-medium text-(--muted)">
@@ -101,7 +101,7 @@ export function LegalPageLayout({
                         {section.title}
                       </h2>
                       {section.subtitle && (
-                        <p className="mt-[6px] text-[14.5px] font-medium text-[#d3d6df]">
+                        <p className="mt-[6px] text-[14.5px] font-medium text-[#e2e5ee]">
                           {section.subtitle}
                         </p>
                       )}
@@ -113,7 +113,7 @@ export function LegalPageLayout({
                       {section.paragraphs.map((text, idx) => (
                         <p
                           key={idx}
-                          className="text-[15px] leading-[1.7] text-[#c2c5d0]"
+                          className="text-[15px] leading-[1.7] text-[#dde0ea]"
                         >
                           {text}
                         </p>
@@ -122,7 +122,7 @@ export function LegalPageLayout({
                   )}
 
                   {section.bullets && (
-                    <ul className="mt-[14px] grid list-disc gap-[8px] pl-[20px] text-[15px] leading-[1.65] text-[#c2c5d0]">
+                    <ul className="mt-[14px] grid list-disc gap-[8px] pl-[20px] text-[15px] leading-[1.65] text-[#dde0ea]">
                       {section.bullets.map((item, idx) => (
                         <li key={idx} className="marker:text-(--coral)">
                           {item}
@@ -184,7 +184,7 @@ export function LegalPageLayout({
                   <p className="text-[15px] font-bold text-(--text)">
                     Have questions about our policies?
                   </p>
-                  <p className="mt-[2px] text-[13.5px] text-[#d3d6df]">
+                  <p className="mt-[2px] text-[13.5px] text-[#e2e5ee]">
                     Reach out directly and our team will respond promptly.
                   </p>
                 </div>

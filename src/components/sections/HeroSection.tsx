@@ -125,7 +125,7 @@ export function HeroSection({
             </h1>
           </div>
           <div className="max-[620px]:order-3">
-            <p className="max-w-[31em] text-[18px] text-[#c2c5d0] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:text-[16px] max-[620px]:text-[17px]">
+            <p className="max-w-[31em] text-[18px] text-[#dde0ea] max-[1060px]:min-[700px]:mx-auto max-[1060px]:min-[700px]:text-[16px] max-[620px]:text-[17px]">
               Build a website that brings in enquiries, a portal that keeps
               customers informed or a mobile app your field team can use on the
               job.
@@ -204,7 +204,7 @@ export function HeroSection({
                 {submittedName ? `, ${submittedName}!` : "!"}
               </h2>
 
-              <p className="max-w-[26em] text-[15px] leading-[1.6] text-[#c7cbd6]">
+              <p className="max-w-[26em] text-[15px] leading-[1.6] text-[#dfe2ec]">
                 {submittedService
                   ? `We’ve received your request for ${submittedService}. Our team will review your project details and get back to you shortly.`
                   : "We’ve received your project details. Our team will review them and get back to you shortly."}

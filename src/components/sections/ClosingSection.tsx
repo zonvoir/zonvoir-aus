@@ -9,7 +9,7 @@ export function ClosingSection() {
           <h2 className="mb-[14px] text-[clamp(32px,3.5vw,48px)] leading-[1.05] tracking-[-0.04em]">
             What would you like <em>to build?</em>
           </h2>
-          <p className="mb-[26px] text-[17px] text-[#c9ccd7] max-[620px]:text-[16.5px]">
+          <p className="mb-[26px] text-[17px] text-[#dfe2ec] max-[620px]:text-[16.5px]">
             Tell us what you need. We’ll reply within one business day.
           </p>
 
@@ -29,7 +29,7 @@ export function ClosingSection() {
             See our Australian projects
           </CommonLink>
 
-          <div className="mt-[10px] flex flex-wrap items-center gap-x-[12px] gap-y-[8px] text-[15px] text-[#c9ccd7]">
+          <div className="mt-[10px] flex flex-wrap items-center gap-x-[12px] gap-y-[8px] text-[15px] text-[#dfe2ec]">
             <CommonStars />
             <span>
               <b className="text-(--text)">5.0</b> from 14 reviews on Clutch

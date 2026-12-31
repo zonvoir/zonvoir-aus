@@ -40,7 +40,7 @@ export function WhySection() {
               <h3 className="text-[21px] tracking-[-0.02em] max-[1060px]:text-[18px] max-[620px]:pt-[12px]">
                 {point.title}
               </h3>
-              <p className="text-[#b4b8c5] max-[1060px]:text-[15px]">
+              <p className="text-[#d5d8e2] max-[1060px]:text-[15px]">
                 {point.description}
               </p>
             </article>

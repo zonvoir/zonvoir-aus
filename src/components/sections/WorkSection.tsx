@@ -77,7 +77,7 @@ export function WorkSection({ onPickService }: WorkSectionProps) {
               {activeStudy.title}
             </h3>
 
-            <p className="mb-[18px] max-w-[44em] border-l-2 border-[#4a4f66] pl-[14px] text-[14.5px] leading-[1.55] text-[#c7cbd6]">
+            <p className="mb-[18px] max-w-[44em] border-l-2 border-[#4a4f66] pl-[14px] text-[14.5px] leading-[1.55] text-[#dfe2ec]">
               {activeStudy.summary}
             </p>
 

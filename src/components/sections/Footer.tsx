@@ -34,7 +34,7 @@ export function Footer({ anchorPrefix = "" }: { anchorPrefix?: string }) {
           aria-label="Quick links"
           className="grid content-start justify-items-start"
         >
-          <h3 className="mb-[12px] mt-[4px] text-[12px] font-bold uppercase tracking-[0.07em] text-[#9296ab]">
+          <h3 className="mb-[12px] mt-[4px] text-[12px] font-bold uppercase tracking-[0.07em] text-[#c0c5d6]">
             Quick links
           </h3>
           {FOOTER_QUICK_LINKS.map((link) => {
@@ -55,7 +55,7 @@ export function Footer({ anchorPrefix = "" }: { anchorPrefix?: string }) {
         </nav>
 
         <div>
-          <h3 className="mb-[12px] mt-[4px] text-[12px] font-bold uppercase tracking-[0.07em] text-[#9296ab]">
+          <h3 className="mb-[12px] mt-[4px] text-[12px] font-bold uppercase tracking-[0.07em] text-[#c0c5d6]">
             Connect with us
           </h3>
           <p className="max-w-[23em] text-[13.5px]">

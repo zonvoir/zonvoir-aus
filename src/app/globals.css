@@ -15,7 +15,7 @@
   --line: #2b2e3b;
   --field: #6a6f82;
   --text: #f8f8fa;
-  --muted: #a3a7b5;
+  --muted: #cfd3df;
   --tint: color-mix(in srgb, var(--coral) 13%, transparent);
   --edge: color-mix(in srgb, var(--coral) 45%, transparent);
   --radius: 16px;
@@ -139,7 +139,7 @@
   }
 
   ::placeholder {
-    color: #8f93a3;
+    color: #aeb3c4;
     opacity: 1;
   }
 }
@@ -761,33 +761,6 @@
     );
   }
 
-  .zv-score {
-    background: linear-gradient(155deg, #cf3a28, #ee5a38 60%, #ff8a50);
-  }
-
-  .zv-score::before,
-  .zv-score::after {
-    content: "";
-    position: absolute;
-    right: -110px;
-    bottom: 70px;
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-    border: 1.5px solid #ffffff3d;
-  }
-
-  .zv-score::after {
-    right: -60px;
-    bottom: 120px;
-    width: 200px;
-    height: 200px;
-  }
-
-  .zv-quote-card {
-    background: linear-gradient(160deg, var(--card-2), var(--card));
-  }
-
   /* FAQ accordion with smooth reveal + chat-bubble Z avatar */
   .zv-faq {
     interpolate-size: allow-keywords;
@@ -845,7 +818,7 @@
     padding: 17px 21px;
     border-radius: 20px 20px 20px 6px;
     background: var(--card-2);
-    color: #d3d6df;
+    color: #e2e5ee;
   }
 
   .zv-faq p::before,
