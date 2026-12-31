@@ -121,18 +121,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());",
           }}
         />
-
-        {/* Google Analitics (GTM-W5364W9M) */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-W5364W9M"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html:
-              "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());",
-          }}
-        />
       </head>
       <body>{children}</body>
     </html>
