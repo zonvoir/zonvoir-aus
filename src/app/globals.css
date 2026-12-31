@@ -190,6 +190,29 @@
   }
 }
 
+@keyframes zv-ty-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes zv-ty-pulse {
+  0%,
+  100% {
+    transform: rotate(-14deg) scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: rotate(-14deg) scale(1.06);
+    opacity: 0.4;
+  }
+}
+
 @layer components {
   /* Alternating section bands with matching card shades */
   main > section {
@@ -441,6 +464,51 @@
       0 28px 70px #000c,
       inset 0 1px 0 #ffffff1a;
     animation: zv-menu-in 0.22s ease-out both;
+  }
+
+  .zv-thankyou-card {
+    background:
+      radial-gradient(
+        380px 300px at 0% 0%,
+        color-mix(in srgb, var(--coral) 32%, transparent),
+        transparent 68%
+      ),
+      radial-gradient(
+        260px 200px at 50% 0%,
+        color-mix(in srgb, #ff8a50 20%, transparent),
+        transparent 72%
+      ),
+      radial-gradient(
+        260px 200px at 96% 100%,
+        color-mix(in srgb, var(--coral) 16%, transparent),
+        transparent 72%
+      ),
+      linear-gradient(160deg, #1b171df5 0%, #11131af5 55%, #12151ef5 100%);
+    box-shadow:
+      0 40px 110px #000c,
+      0 0 60px color-mix(in srgb, var(--coral) 12%, transparent),
+      inset 0 1px 0 color-mix(in srgb, #ff9a73 35%, transparent);
+    animation: zv-ty-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .zv-ty-dots {
+    background-image: radial-gradient(
+      color-mix(in srgb, var(--coral) 42%, transparent) 1.5px,
+      transparent 1.5px
+    );
+    background-size: 16px 16px;
+    -webkit-mask: radial-gradient(circle at 100% 0%, #000 18%, transparent 72%);
+    mask: radial-gradient(circle at 100% 0%, #000 18%, transparent 72%);
+  }
+
+  .zv-ty-badge-glow {
+    filter: drop-shadow(
+      0 16px 34px color-mix(in srgb, var(--coral) 48%, transparent)
+    );
+  }
+
+  .zv-ty-ring {
+    animation: zv-ty-pulse 3s ease-in-out infinite;
   }
 
   /* Why Zonvoir journey scene */

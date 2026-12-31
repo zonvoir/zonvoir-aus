@@ -18,22 +18,12 @@ import { WorkSection } from "./sections/WorkSection";
 
 export function ZonvoirLanding() {
   const [selectedService, setSelectedService] = useState("");
-  const [submitted, setSubmitted] = useState(false);
 
   const handlePickService = useCallback((pickIndex: number) => {
     const picked = SERVICE_OPTIONS[pickIndex - 1];
     if (picked) {
       setSelectedService(picked);
-      setSubmitted(false);
     }
-  }, []);
-
-  const handleResetNotice = useCallback(() => {
-    setSubmitted(false);
-  }, []);
-
-  const handleSubmitSuccess = useCallback(() => {
-    setSubmitted(true);
   }, []);
 
   return (
@@ -43,9 +33,6 @@ export function ZonvoirLanding() {
         <HeroSection
           selectedService={selectedService}
           onServiceChange={setSelectedService}
-          submitted={submitted}
-          onResetNotice={handleResetNotice}
-          onSubmitSuccess={handleSubmitSuccess}
         />
         <StatsBar />
         <ServicesSection onPickService={handlePickService} />
