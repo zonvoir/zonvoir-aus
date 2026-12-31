@@ -97,6 +97,10 @@ export const metadata: Metadata = {
     creator: "@zonvoir",
     images: ["/images/dashboard-mockup.webp"],
   },
+  // Google Site Verification meta tag (Search console)
+  verification: {
+    google: "ikYERbHhRmGthvoVFKOHRTbdC2VEI3Oh4VE9Pr1nDHQ",
+  },
   formatDetection: {
     telephone: false,
   },
@@ -105,6 +109,31 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-AU" className={jakarta.variable}>
+      <head>
+        {/* Google Tag Manager (GTM-5HW2MKF7) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-5HW2MKF7"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());",
+          }}
+        />
+
+        {/* Google Analitics (GTM-W5364W9M) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-W5364W9M"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());",
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
