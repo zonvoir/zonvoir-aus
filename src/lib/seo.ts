@@ -5,6 +5,6 @@ export const SITE_URL = (
 export const SITE_NAME = "Zonvoir Technologies Pvt Ltd";
 export const SITE_SHORT_NAME = "Zonvoir";
 export const SITE_DEFAULT_TITLE =
-  "Web Development Australia | Custom Web Design | Zonvoir";
+  "Custom Software & AI Automation Company Australia | Zonvoir Technologies";
 export const SITE_DEFAULT_DESCRIPTION =
-  "Hire experienced web developers for custom websites, web applications, mobile apps and outsourced development across Australia. Book a free consultation.";
+  "Zonvoir Technologies is a trusted CRM Development Company in Australia, delivering custom CRM solutions, software development and AI automation to help businesses grow.";
